@@ -1,7 +1,7 @@
-Subject: Confidential: Trustscore Algorithm Documentation & IP Declaration - https://www.google.com/search?q=Takemymoney.com
+Subject: Confidential: Trustscore Algorithm Documentation & IP Declaration - https://www.google.com/search?q=Takemymoney.co.in
 ​Date of Documentation: March 26, 2026
 Author & Lead Developer: Van Ram Lian
-Project Integration: https://www.google.com/search?q=Takemymoney.com (Web Application & Browser Extension)
+Project Integration: https://www.google.com/search?q=Takemymoney.co.in (Web Application & Browser Extension)
 ​1. Overview & Declaration of Originality
 ​This document serves as an official timestamped record of the original concept and functional mechanics of the "Trustscore" algorithm. Trustscore is a proprietary scoring system developed by Van Ram Lian (conceptualized on 12.03.2026) for evaluating product reliability on e-commerce platforms.
 ​2. Core Purpose
@@ -13,4 +13,4 @@ Project Integration: https://www.google.com/search?q=Takemymoney.com (Web Applic
 ​Consumer "Fake Reports": Integrating crowdsourced or identified reports of counterfeit products or misleading listings to penalize untrustworthy sellers.
 ​Data Management: The underlying architecture utilizes a lightweight JSON database structure to efficiently manage product caches, seller profiles, and penalty logs, allowing for rapid score calculation and real-time price drop alerts.
 ​4. Intellectual Property Claim
-​The specific logic, data weighting, database schema, and scoring thresholds used to generate the final "Trustscore" are the exclusive intellectual property of Van Ram Lian. This methodology is actively implemented within the https://www.google.com/search?q=Takemymoney.com ecosystem.
+​The specific logic, data weighting, database schema, and scoring thresholds used to generate the final "Trustscore" are the exclusive intellectual property of Van Ram Lian. This methodology is actively implemented within the https://www.google.com/search?q=Takemymoney.co.in ecosystem.
